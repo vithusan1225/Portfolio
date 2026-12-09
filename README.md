@@ -95,6 +95,7 @@ This project is deployed to GitHub Pages at:
 https://vithusan1225.github.io/Portfolio/
 
 Pushing to `main` automatically builds and deploys the site through GitHub Actions.
+For the first deployment, set the repository’s Pages source to **GitHub Actions** in **Settings → Pages**.
 
 ## Author
 
