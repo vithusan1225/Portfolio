@@ -96,6 +96,7 @@ https://vithusan1225.github.io/Portfolio/
 
 Pushing to `main` automatically builds and deploys the site through GitHub Actions.
 For the first deployment, set the repository’s Pages source to **GitHub Actions** in **Settings → Pages**.
+You can also start a deployment manually from **Actions → Deploy to GitHub Pages → Run workflow**.
 
 ## Author
 
