@@ -90,11 +90,11 @@ Update portfolio details in:
 
 ## Deployment
 
-This project is ready to deploy on static hosting platforms such as:
+This project is deployed to GitHub Pages at:
 
-- Vercel
-- Netlify
-- GitHub Pages
+https://vithusan1225.github.io/Portfolio/
+
+Pushing to `main` automatically builds and deploys the site through GitHub Actions.
 
 ## Author
 
